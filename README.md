@@ -5,10 +5,11 @@ This is lightweight mod for Minecrafrt 1.21.11 designed to make managing your pe
 **Features:**
 
 - **Mass controll:** Press G to toggle the "Sit" or "Stand" state of all your tamed mobs nearby
-- **Radius: **Automatically detects pets within a 20-block around you
+- **Radius:** Automatically detects pets within a 20-block around you
 - **Target Filter:** Look at a specific type of mob and press G to control only that species. Target nothing to control all nearby pets
 
 **Requirements:**
 
 Fabric Loader
 Fabric API
+
