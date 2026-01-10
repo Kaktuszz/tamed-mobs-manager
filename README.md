@@ -10,7 +10,5 @@ This is lightweight mod for Minecrafrt 1.21.11 designed to make managing your pe
 
 **Requirements:**
 
-Fabric Loader
-Fabric API -> https://www.curseforge.com/minecraft/mc-mods/fabric-api
-
-
+- Fabric Loader
+- Fabric API -> https://www.curseforge.com/minecraft/mc-mods/fabric-api
