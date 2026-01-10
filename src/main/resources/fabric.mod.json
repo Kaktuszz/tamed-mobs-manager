@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "tamed_mobs_manager",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Tamed Mobs Manager",
+	"description": "A utility mod that allows you to toggle the sitting state of all (or specific) tamed mobs within a 20-block radius",
 	"authors": [
-		"Me!"
+		"Ledar48"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
+		"homepage": "",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"com.example.ExampleModClient"
+		],
+		"fabric-datagen": [
+			"com.example.docs.datagen.ModDataGenerator"
 		]
 	},
 	"mixins": [
